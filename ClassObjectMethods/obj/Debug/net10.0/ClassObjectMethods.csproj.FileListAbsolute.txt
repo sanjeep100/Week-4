@@ -1,0 +1,14 @@
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.deps.json
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.runtimeconfig.json
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.dll
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.pdb
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfoInputs.cache
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfo.cs
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.csproj.CoreCompileInputs.cache
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.dll
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/refint/ClassObjectMethods.dll
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.pdb
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.genruntimeconfig.cache
+/Users/leofinblahblah/Downloads/cSharp/ClassObjectMethods/obj/Debug/net10.0/ref/ClassObjectMethods.dll
